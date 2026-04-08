@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    background: linear-gradient(to top right,pink,coral,chocolate);
+    height: 731px;
+}
+#bold{
+    width: 35px;
+    height: 30px;
+    border-radius: 7px;
+    border: 3px solid black;
+    cursor: pointer;
+}
+#italic{
+    width: 33px;
+    height: 30px;
+    border-radius: 7px;
+    border: 3px solid black;
+    cursor: pointer;
+}
+#underline{
+    width: 30px;
+    height: 30px;
+    border-radius: 7px;
+    border: 3px solid black;
+    cursor: pointer;
+}
+#strike{
+    width: 30px;
+    height: 30px;
+    border-radius: 7px;
+    border: 3px solid black;
+    cursor: pointer;
+}
+#clear{
+    width: 60px;
+    height: 30px;
+    border-radius: 7px;
+    border: 3px solid black;
+    cursor: pointer;
+}
+#color{
+    position: relative;
+    top: 2px;
+    border-radius: 7px;
+    border: 3px solid black;
+    padding: 3px;
+    height: 30px;
+    cursor: pointer;
+}
+#font{
+    height: 30px;
+    border: 3px solid black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+#size{
+    width: 40px;
+    height: 30px;
+    border-radius: 7px;
+    border: 3px solid black;
+    cursor: pointer;
+}
+
+#bgcolor{
+    width: 35px;
+    height: 30px;
+    position: relative;
+    top: 8px;
+    border: 3px solid black;
+    border-radius: 7px;
+}
+#left{
+    height: 35px;
+    position: relative;
+    top: 8px;
+    border: 3px solid black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+#center{
+    height: 35px;
+    position: relative;
+    top: 8px;
+    border: 3px solid black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+#right{
+    height: 35px;
+    position: relative;
+    top: 8px;
+    border: 3px solid black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+#justify{
+    height: 35px;
+    position: relative;
+    top: 8px;
+    border: 3px solid black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+#heading{
+    position: relative;
+    top: 20px;
+    font-family:'Algerian';
+    font-size: 50px;
+}
+.container3{
+    position: relative;
+    top: 70px;
+    height: 400px;
+    width: 900px;
+    border: 3px solid black;
+    border-radius: 7px;
+    background: linear-gradient(to top right,pink,coral,chocolate,rgb(251, 107, 54));
+    box-shadow: 30px 30px 10px coral;
+}
+.container2{
+    position: relative;
+    top: 50px;
+    background: linear-gradient(to top right,pink,coral,chocolate,orange);
+    width: 900px;
+    height: 60px;
+    border-radius: 7px;
+}
+#para{
+    text-align: left;
+}
+span{
+    position: relative;
+    top: 2px;
+    border-radius: 7px;
+    border: 3px solid black;
+    padding: 3px;
+    height: 30px;
+}
+#bgcolor{
+    position: relative;
+    top: -2px;
+    left: 4px;
+    border-radius: 7px;
+    border: 3px solid black;
+    padding: 2px;
+    height: 25px;
+    cursor: pointer;
+}
+#image1{
+     position: relative;
+     top: 12px;
+}
